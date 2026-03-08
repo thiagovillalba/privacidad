@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Política de Privacidad — N8N F5</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,600;1,9..144,300&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f5f2eb;
+      --ink: #1a1a18;
+      --accent: #2d6a4f;
+      --accent2: #b7e4c7;
+      --muted: #6b6b5e;
+      --border: #d4cfc3;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Fraunces', Georgia, serif;
+      min-height: 100vh;
+      padding: 0;
+    }
+
+    header {
+      border-bottom: 2px solid var(--ink);
+      padding: 2.5rem 2rem 2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+      animation: fadeDown 0.7s ease both;
+    }
+
+    .brand {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    header h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 600;
+      line-height: 1.1;
+      letter-spacing: -0.02em;
+    }
+
+    header p.meta {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.72rem;
+      color: var(--muted);
+      margin-top: 0.6rem;
+    }
+
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      padding: 3rem 2rem 5rem;
+      animation: fadeUp 0.8s ease 0.15s both;
+    }
+
+    .intro {
+      font-size: 1.15rem;
+      line-height: 1.75;
+      color: var(--muted);
+      font-style: italic;
+      border-left: 3px solid var(--accent);
+      padding-left: 1.2rem;
+      margin-bottom: 3rem;
+    }
+
+    section {
+      margin-bottom: 2.8rem;
+    }
+
+    section h2 {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    section h2::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    section p, section li {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #3a3a32;
+    }
+
+    section ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 0.6rem;
+    }
+
+    section ul li {
+      padding: 0.3rem 0 0.3rem 1.4rem;
+      position: relative;
+    }
+
+    section ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.85rem;
+    }
+
+    .highlight-box {
+      background: var(--accent2);
+      border: 1.5px solid var(--accent);
+      border-radius: 4px;
+      padding: 1.2rem 1.5rem;
+      margin-top: 1rem;
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: #1a3a2a;
+    }
+
+    .highlight-box strong {
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.05em;
+    }
+
+    footer {
+      border-top: 2px solid var(--ink);
+      padding: 2rem;
+      font-family: 'IBM Plex Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    @keyframes fadeDown {
+      from { opacity: 0; transform: translateY(-16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 600px) {
+      header { padding: 1.8rem 1.2rem 1.4rem; }
+      main { padding: 2rem 1.2rem 4rem; }
+      footer { padding: 1.5rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="brand">Thiago Automatizaciones</span>
+  <h1>Política de Privacidad</h1>
+  <p class="meta">Aplicación: N8N F5 &nbsp;·&nbsp; Última actualización: 08 de marzo de 2026</p>
+</header>
+
+<main>
+
+  <p class="intro">
+    Esta política describe cómo N8N F5, desarrollada por Thiago Automatizaciones, recopila, usa y protege la información de los usuarios que interactúan con nuestro asistente virtual a través de WhatsApp.
+  </p>
+
+  <section>
+    <h2>1. Responsable del tratamiento</h2>
+    <p>El responsable del tratamiento de los datos personales es <strong>Thiago Automatizaciones</strong>, con actividad en la República Argentina. Para consultas sobre privacidad podés escribirnos a través de los canales de contacto disponibles en la aplicación.</p>
+  </section>
+
+  <section>
+    <h2>2. Información que recopilamos</h2>
+    <p>Al interactuar con el asistente N8N F5 a través de WhatsApp, podemos recopilar:</p>
+    <ul>
+      <li>Número de teléfono asociado a tu cuenta de WhatsApp</li>
+      <li>Nombre que figura en tu perfil de WhatsApp (si está disponible)</li>
+      <li>Contenido de los mensajes de texto que enviás al asistente</li>
+      <li>Mensajes de voz (que son transcritos a texto para su procesamiento)</li>
+      <li>Fecha y hora de las interacciones</li>
+      <li>Datos de reservas: nombre, fecha y horario solicitado</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. Finalidad del uso de los datos</h2>
+    <p>Utilizamos la información exclusivamente para:</p>
+    <ul>
+      <li>Responder tus consultas sobre disponibilidad, precios y servicios</li>
+      <li>Gestionar reservas de canchas (crear, modificar o cancelar)</li>
+      <li>Mantener el contexto de la conversación durante la sesión activa</li>
+      <li>Mejorar el funcionamiento del asistente virtual</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. Almacenamiento y retención</h2>
+    <p>El historial de conversación se conserva de forma temporal para garantizar una experiencia fluida. Las sesiones se reinician automáticamente cada 24 horas. Los datos de reservas se almacenan en una base de datos segura únicamente durante el tiempo necesario para cumplir con el servicio.</p>
+    <div class="highlight-box">
+      <strong>Importante:</strong> No compartimos, vendemos ni cedemos tus datos personales a terceros con fines comerciales o publicitarios.
+    </div>
+  </section>
+
+  <section>
+    <h2>5. Compartición de datos con terceros</h2>
+    <p>Para el funcionamiento del servicio utilizamos los siguientes proveedores, quienes procesan datos bajo sus propias políticas de privacidad:</p>
+    <ul>
+      <li>Meta Platforms (WhatsApp Business API) — canal de comunicación</li>
+      <li>OpenAI — procesamiento de lenguaje natural y transcripción de audio</li>
+      <li>Google Calendar API — gestión de reservas</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>6. Seguridad de la información</h2>
+    <p>Implementamos medidas técnicas y organizativas razonables para proteger tus datos contra accesos no autorizados, pérdida o alteración. El acceso a la información de reservas está restringido únicamente al número de teléfono desde el cual se realizó la solicitud.</p>
+  </section>
+
+  <section>
+    <h2>7. Derechos del usuario</h2>
+    <p>De acuerdo con la Ley N° 25.326 de Protección de Datos Personales de la República Argentina, tenés derecho a:</p>
+    <ul>
+      <li>Acceder a los datos personales que tenemos sobre vos</li>
+      <li>Solicitar la rectificación de datos incorrectos</li>
+      <li>Solicitar la eliminación de tus datos personales</li>
+      <li>Oponerte al tratamiento de tus datos</li>
+    </ul>
+    <p style="margin-top:0.8rem;">Para ejercer estos derechos, contactanos a través del asistente virtual o los medios de contacto del negocio.</p>
+  </section>
+
+  <section>
+    <h2>8. Menores de edad</h2>
+    <p>Este servicio no está dirigido a menores de 13 años. No recopilamos intencionalmente datos de menores. Si creés que un menor ha interactuado con el servicio, contactanos para eliminar esa información.</p>
+  </section>
+
+  <section>
+    <h2>9. Cambios en esta política</h2>
+    <p>Podemos actualizar esta política en cualquier momento. La fecha de última actualización siempre estará indicada al inicio del documento. El uso continuado del servicio implica la aceptación de los cambios.</p>
+  </section>
+
+</main>
+
+<footer>
+  <span>© 2026 Thiago Automatizaciones — N8N F5</span>
+  <span>República Argentina &nbsp;·&nbsp; Ley 25.326</span>
+</footer>
+
+</body>
+</html>
